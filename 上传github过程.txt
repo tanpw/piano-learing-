@@ -1,0 +1,35 @@
+钢琴学习项目上传 GitHub 过程记录
+
+1. 创建 README.md 文件
+   命令：echo "# piano-learing-" >> README.md
+
+2. 初始化 Git 仓库
+   命令：git init
+   结果：已初始化空的 Git 仓库于 /media/tpw/E1/钢琴/.git/
+
+3. 添加 README.md 到暂存区
+   命令：git add README.md
+
+4. 提交更改
+   命令：git commit -m "first commit"
+   结果：[master （根提交） 616fece] first commit
+          1 file changed, 1 insertion(+)
+          create mode 100644 README.md
+
+5. 重命名分支为 main
+   命令：git branch -M main
+
+6. 添加远程仓库
+   命令：git remote add origin https://github.com/tanpw/piano-learing-.git
+
+7. 推送到 GitHub
+   命令：git push -u origin main
+   结果：枚举对象中: 3, 完成.
+          对象计数中: 100% (3/3), 完成.
+          写入对象中: 100% (3/3), 232 字节 | 232.00 KiB/s, 完成.
+          Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+          To https://github.com/tanpw/piano-learing-.git
+           * [new branch]      main -> main
+          分支 'main' 设置为跟踪 'origin/main'。
+
+上传完成！项目已成功推送到 GitHub 仓库：https://github.com/tanpw/piano-learing-.git
